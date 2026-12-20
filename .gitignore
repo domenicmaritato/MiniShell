@@ -1,0 +1,4 @@
+/minishell
+/src/*.o
+__pycache__/
+*.dSYM/
